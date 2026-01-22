@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio | Confraria da Carne</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="Imagens/ChatGPT Image 30 de dez. de 2025, 14_29_38.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="Imagens/ChatGPT Image 30 de dez. de 2025, 14_29_38.png">
+    <link rel="apple-touch-icon" href="Imagens/ChatGPT Image 30 de dez. de 2025, 14_29_38.png">
+</head>
+
+<body class="menu-page">
+    <div class="custom-bg"></div>
+
+    <nav class="glass-card nav-bar slide-in-down">
+        <a href="https://www.instagram.com/confraria.da.carne/" class="back-link">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 12H5M12 19l-7-7 7-7" />
+            </svg>
+            Voltar
+        </a>
+        <h1 class="nav-title">Cardápio</h1>
+        <div class="nav-space"></div>
+    </nav>
+
+    <main class="menu-container">
+        <!-- Categories Navigation -->
+        <div class="category-scroll slide-in-down delay-1">
+            <button class="cat-pill active" onclick="scrollToCategory('marmita-dia')">Jantinha</button>
+            <button class="cat-pill" onclick="scrollToCategory('espetinhos')">Espetinhos</button>
+            <button class="cat-pill" onclick="scrollToCategory('bebidas')">Bebidas</button>
+            <button class="cat-pill" onclick="scrollToCategory('doces')">Doces</button>
+        </div>
+
+
+        <!-- Section: Marmitas -->
+        <section id="marmita-dia" class="menu-section slide-in-up delay-2">
+            <div class="section-header">
+                <h2>Jantinha</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/Jantinha COMPLETA.png" alt="Jantinha Completa">
+                    </div>
+                    <div class="product-info">
+                        <h3>Jantinha Completa</h3>
+
+                        <p class="product-desc">
+                            (Arroz, feijão, vinagrete, farofa e 1 espeto tradicional)
+                        </p>
+
+                        <div class="price-row">
+                            <span class="price-label">A partir de</span>
+                            <span class="price">R$ 19,90</span>
+                        </div>
+
+                        <button class="btn-add" onclick="abrirModalEspeto()">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/Gemini_Generated_Image_wac0ttwac0ttwac0.png" alt="Jantinha Simples">
+                    </div>
+                    <div class="product-info">
+                        <h3>Jantinha Simples</h3>
+
+                        <p class="product-desc">
+                            (Arroz, feijão, vinagrete e farofa)
+                        </p>
+
+                        <div class="price-row">
+                            <span class="price-label">A partir de</span>
+                            <span class="price">R$ 13,90</span>
+                        </div>
+
+                        <button class="btn-add" onclick="addToCart('Jantinha Simples', 13.90)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+
+                    </div>
+                </div>
+        </section>
+
+        <!-- Section: Espetinhos -->
+        <section id="espetinhos" class="menu-section slide-in-up delay-2">
+            <div class="section-header">
+                <h2>Espetinhos Tradicionais</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="products-grid">
+
+                <!-- Espetinho Carne -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/carne.png" alt="Espetinho de Carne">
+                    </div>
+                    <div class="product-info">
+                        <h3>Espetinho de Carne</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 9,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Espetinho de Carne', 9.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- Espetinho Frango -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/Frango.webp" alt="Espetinho de Frango">
+                    </div>
+                    <div class="product-info">
+                        <h3>Espetinho de Frango (Sobrecoxa)</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 9,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Espetinho de Frango', 9.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Linguiça Cuiabana -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/linguiça.webp" alt="Linguiça Cuiabana">
+                    </div>
+                    <div class="product-info">
+                        <h3>Linguiça Cuiabana (Rúcula e Provolone)</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 9,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Linguiça Cuiabana', 9.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Linguiça Fina Pernil -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/linguica fina.jpg" alt="Linguiça Fina Pernil">
+                    </div>
+                    <div class="product-info">
+                        <h3>Linguiça Fina Pernil</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 9,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Linguiça Fina Pernil', 9.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Kafta com Queijo -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/kafta queijo.webp" alt="Kafta com Queijo">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kafta com Queijo</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 9,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Kafta com Queijo', 9.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Coração -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/coraçãozin.jpg" alt="Espetinho de Coração">
+                    </div>
+                    <div class="product-info">
+                        <h3>Coração</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 9,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Espetinho de Coração', 9.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mandioca com Queijo -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/espeto-de-medalhao-de-queijo-coalho.jpg" alt="Mandioca com Queijo">
+                    </div>
+                    <div class="product-info">
+                        <h3>Med. Mandioca c/ Queijo</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 9,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Mandioca com Queijo', 9.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="espetinhos-especiais" class="menu-section slide-in-up delay-2">
+            <div class="section-header">
+                <h2>Espetinhos Especiais</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="products-grid">
+
+                <!-- Cupim com Queijo -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/espetinhos especiais/cupim queijo.png" alt="Cupim com Queijo">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cupim c/ Queijo</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 13,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Cupim com Queijo', 13.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Romeu e Julieta -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/espetinhos especiais/romeu e julieta alterado.png" alt="Romeu e Julieta">
+                    </div>
+                    <div class="product-info">
+                        <h3>Romeu e Julieta</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 10,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Romeu e Julieta', 10.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Provolone -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/espetinhos especiais/provolone.webp" alt="Provolone">
+                    </div>
+                    <div class="product-info">
+                        <h3>Provolone</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 10,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Provolone', 10.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Medalhão de Frango -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/espetinhos especiais/medalhao frango.jpg" alt="Medalhão de Frango">
+                    </div>
+                    <div class="product-info">
+                        <h3>Medalhão de Frango</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 10,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Medalhão de Frango', 10.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tulipa de Frango -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/espetinhos especiais/tulipa.webp" alt="Tulipa de Frango">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tulipa de Frango</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 7,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Tulipa de Frango', 7.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Queijo Coalho -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/espetinhos especiais/queijio coalho.webp" alt="Queijo Coalho">
+                    </div>
+                    <div class="product-info">
+                        <h3>Queijo Coalho</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 9,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Queijo Coalho', 9.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Pão de Alho -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/espetinhos especiais/pao-de-alho-IMG_7232.jpg" alt="Pão de Alho">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pão de Alho</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 7,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Pão de Alho', 7.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <!-- Section: Bebidas -->
+        <section id="bebidas" class="menu-section slide-in-up delay-2">
+            <div class="section-header">
+                <h2>Bebidas</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="products-grid">
+                <!-- Drink 1 -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/coca.jpg" alt="Refrigerante Lata">
+                    </div>
+                    <div class="product-info">
+                        <h3>Refri lata</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 6,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Refrigerante Lata', 6.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Drink 2 -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/Suco uva.png" alt="Suco Uva">
+                    </div>
+                    <div class="product-info">
+                        <h3>Suco Dell Vale Lata</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 6,90</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Suco Uva', 6.90)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Drink 3 -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/Lemon Fresh.png" alt="Sprite Lemon Fresh">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sprite Lemon Fresh</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 6,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Sprite Lemon Fresh', 6.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Drink 4 -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/AGUAAA.png" alt="Água Natural">
+                    </div>
+                    <div class="product-info">
+                        <h3>Água Natural</h3>
+                        <div class="price-row">
+                            <span class="price">R$ 4,00</span>
+                        </div>
+                        <button class="btn-add" onclick="addToCart('Água Natural', 4.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+        </section>
+        <script>
+        </script>
+
+        <!-- Section: Doces -->
+        <section id="doces" class="menu-section slide-in-up delay-2">
+            <div class="section-header">
+                <h2>Sobremesas</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="products-grid">
+
+                <!-- Sobremesa 1 -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/doces/brigadeiro gourmet.jpg" alt="Brigadeiro Gourmet">
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Brigadeiro Gourmet</h3>
+                        <p class="product-desc">Sabor intenso e finalização impecável.</p>
+
+                        <div class="price-row">
+                            <span class="price">R$ 6,00</span>
+                        </div>
+
+                        <button class="btn-add" onclick="addToCart('Brigadeiro Gourmet', 6.00)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+
+                <!-- Sobremesa 2 -->
+                <div class="glass-card product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Imagens/doces/brownie-com-sorvete.webp" alt="Brownie">
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Brownie</h3>
+                        <p class="product-desc">Crocante por fora, surreal por dentro.</p>
+
+                        <div class="price-row">
+                            <span class="price">R$ 7,90</span>
+                        </div>
+
+                        <button class="btn-add" onclick="addToCart('Brownie', 7.90)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+    </main>
+    </div>
+    </section>
+
+
+
+    <!-- MODAL ESCOLHA DO ESPETINHO -->
+    <div id="modal-espeto" class="modal-overlay">
+        <div class="modal-box glass-card">
+            <h3>Escolha seu espetinho</h3>
+
+            <div class="espeto-options">
+                <label><input type="radio" name="espeto" value="Carne"> Carne</label>
+                <label><input type="radio" name="espeto" value="Frango"> Frango (Sobrecoxa)</label>
+                <label><input type="radio" name="espeto" value="Linguiça Cuiabana"> Linguiça Cuiabana (Rúcula e
+                    Provolone)</label>
+                <label><input type="radio" name="espeto" value="Linguiça Fina Pernil"> Linguiça Fina Pernil</label>
+                <label><input type="radio" name="espeto" value="Kafta com Queijo"> Kafta com Queijo</label>
+                <label><input type="radio" name="espeto" value="Coração"> Coração</label>
+                <label><input type="radio" name="espeto" value="Med. de Mandioca c/ Queijo"> Med. de Mandioca c/
+                    Queijo</label>
+
+            </div>
+
+            <button class="btn-confirm" onclick="confirmarJantinha()">
+                Confirmar
+            </button>
+
+            <button class="btn-close" onclick="fecharModalEspeto()">Cancelar</button>
+        </div>
+    </div>
+    <script>
+    </script>
+
+    <!-- BOTÃO DO CARRINHO -->
+    <div id="cart-button" onclick="toggleCart()" style="display:none;">
+        🛒
+        <span id="cart-count">0</span>
+    </div>
+
+    <!-- MODAL DO CARRINHO -->
+    <!-- MODAL DO CARRINHO -->
+    <div id="cart-modal">
+        <div class="cart-header">
+            <h3>Seu pedido</h3>
+            <span class="cart-arrow" onclick="toggleCart()">✕</span>
+        </div>
+
+        <div class="cart-content">
+
+            <div class="order-notes">
+                <label for="order-notes-input">Observações do pedido</label>
+                <textarea id="order-notes-input" placeholder="Ex: sem cebola, carne bem passada..." rows="3"></textarea>
+            </div>
+
+            <div id="cart-items"></div>
+
+            <p style="margin-top:10px">
+                Total: R$ <strong><span id="cart-total">0.00</span></strong>
+            </p>
+
+            <div class="order-type">
+                <p><strong>Como deseja receber?</strong></p>
+
+                <label>
+                    <input type="radio" name="deliveryType" value="retirada" checked>
+                    Retirada no local
+                </label>
+
+                <label>
+                    <input type="radio" name="deliveryType" value="entrega">
+                    Entrega
+                </label>
+
+                <div id="address-field">
+                    <input type="text" id="address-input" placeholder="Digite seu endereço completo">
+                </div>
+            </div>
+
+            <!-- FORMA DE PAGAMENTO -->
+            <div class="order-type">
+                <p>Forma de pagamento</p>
+
+                <label>
+                    <input type="radio" name="paymentMethod" value="Débito" onclick="toggleTroco(false)">
+                    Débito
+                </label>
+
+                <label>
+                    <input type="radio" name="paymentMethod" value="Crédito" onclick="toggleTroco(false)">
+                    Crédito
+                </label>
+
+                <label>
+                    <input type="radio" name="paymentMethod" value="Pix" onclick="toggleTroco(false)">
+                    Pix
+                </label>
+
+                <label>
+                    <input type="radio" name="paymentMethod" value="Dinheiro" onclick="toggleTroco(true)">
+                    Dinheiro
+                </label>
+            </div>
+
+            <!-- CAMPO DE TROCO -->
+            <div id="troco-field" style="display: none;">
+                <input type="text" id="troco-input" placeholder="Valor para o troco" />
+            </div>
+
+            <button class="btn-finalizar" onclick="finalizarPedido()">
+                Finalizar no WhatsApp
+            </button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+
+
+
+
+
+</body>
+
+</html>
